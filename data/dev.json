@@ -1,0 +1,602 @@
+{
+  "ID117": {
+    "pubmed_id": "PMID:32350462",
+    "passage": "Within 19 days after symptom onset, 100% of patients tested positive for antiviral immunoglobulin-G (IgG). Seroconversion for IgG and IgM occurred simultaneously or sequentially.",
+    "entities": [
+      {
+        "id": "http://purl.obolibrary.org/obo/GO_0002377",
+        "name": "immunoglobulin production"
+      }
+    ],
+    "relations": []
+  },
+  "ID297": {
+    "pubmed_id": "Wikipedia:heart_failure",
+    "passage": "Failure of the left side of the heart causes blood to back up (be congested) into the lungs, causing respiratory symptoms and fatigue due to insufficient supply of oxygenated blood. For example, left ventricular failure allows pulmonary edema and pulmonary hypertension to occur, which increase stress on the right ventricle.",
+    "entities": [
+      {
+        "id": "http://purl.bioontology.org/ontology/HOIP/HOIP_0041592",
+        "name": "pulmonary congestion"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/HOIP/HOIP_0041008",
+        "name": "increasing blood pressure"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/HOIP/HOIP_0040934",
+        "name": "left ventricular dysfunction"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/HOIP/HOIP_0040936",
+        "name": "decreasing cardiac output"
+      }
+    ],
+    "relations": [
+      {
+        "subj": "http://purl.bioontology.org/ontology/HOIP/HOIP_0040934",
+        "rel_id": "http://purl.bioontology.org/ontology/HOIP/HOIP_0000069",
+        "rel_name": "has result",
+        "obj": "http://purl.bioontology.org/ontology/HOIP/HOIP_0040936"
+      },
+      {
+        "subj": "http://purl.bioontology.org/ontology/HOIP/HOIP_0041592",
+        "rel_id": "http://purl.bioontology.org/ontology/HOIP/HOIP_0000069",
+        "rel_name": "has result",
+        "obj": "http://purl.bioontology.org/ontology/HOIP/HOIP_0041008"
+      }
+    ]
+  },
+  "ID35": {
+    "pubmed_id": "PMID:33462185",
+    "passage": "The SARS-CoV-2 spike (S) glycoproteins facilitate the binding and subsequent fusion of this coronavirus with the host cell membrane. These are cleaved (during the host cell entry or the production of SARS-CoV-2 particles) into two components that remain non-covalently linked, namely S1 which constitutes the cell connecting head of this molecule and S2 which remains anchored to the viral membrane and facilitates its fusion. As such, S1 binds to angiotensin-converting enzyme 2 (ACE2) on the cell membrane, whilst S2 mediates the fusion between the viral and host cell membranes after proteolytic exposure of a S2 fusion peptide by transmembrane protease serine 2 (TMPRSS2) or other host cell proteases, such as furin, located within the host cell secretory pathway and endocytic compartments. Indeed, furin cleaves the SARS-CoV-2 S glycoprotein at the S1-S2 junction/boundary which consists of a sequence of basic amino acids. Notably, this furin-mediated cleavage of the polybasic S1-S2 junction exposes a carboxyl-terminal motif [RRAR, where R represents arginine (Arg): Arg-Arg-Ala-Arg], which conforms to the 窶廚-end rule窶 (CendR) motif [R-XX-R, where R represents arginine (Arg) and can be substituted by lysine (Lys), whilst X can be any amino acid]. This CendR motif of S1 can bind to neuropilin-1 via its b1 domain (NRP1; a pleiotropic single-transmembrane co-receptor for class-3 semaphorins and vascular endothelial growth factors), which is shown to act as a host cell mediator that can increase the SARS-CoV-2 infectivity and contribute to its tissue/organ tropism.",
+    "entities": [
+      {
+        "id": "http://purl.obolibrary.org/obo/GO_0046718",
+        "name": "viral entry into host cell"
+      },
+      {
+        "id": "http://purl.obolibrary.org/obo/GO_0046789",
+        "name": "host cell surface receptor binding"
+      },
+      {
+        "id": "http://purl.obolibrary.org/obo/GO_0098670",
+        "name": "entry receptor-mediated virion attachment to host cell"
+      }
+    ],
+    "relations": [
+      {
+        "subj": "http://purl.obolibrary.org/obo/GO_0098670",
+        "rel_id": "http://purl.bioontology.org/ontology/HOIP/HOIP_0000069",
+        "rel_name": "has result",
+        "obj": "http://purl.obolibrary.org/obo/GO_0046718"
+      },
+      {
+        "subj": "http://purl.obolibrary.org/obo/GO_0098670",
+        "rel_id": "http://purl.bioontology.org/ontology/HOIP/HOIP_0000012",
+        "rel_name": "has molecular reaction",
+        "obj": "http://purl.obolibrary.org/obo/GO_0046789"
+      }
+    ]
+  },
+  "ID33": {
+    "pubmed_id": "PMID:32361028",
+    "passage": "SARS-Cov-2 entry into a cell is dependent upon binding of the viral spike (S) protein to cellular receptor and on cleavage of the spike protein by the host cell proteases such as Cathepsin L and Cathepsin B.",
+    "entities": [
+      {
+        "id": "http://purl.obolibrary.org/obo/GO_0046789",
+        "name": "host cell surface receptor binding"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/HOIP/HOIP_0036346",
+        "name": "cleavage of viral spike protein"
+      },
+      {
+        "id": "http://purl.obolibrary.org/obo/GO_0046812",
+        "name": "host cell surface binding"
+      }
+    ],
+    "relations": [
+      {
+        "subj": "http://purl.obolibrary.org/obo/GO_0046789",
+        "rel_id": "http://purl.bioontology.org/ontology/HOIP/HOIP_0000069",
+        "rel_name": "has result",
+        "obj": "http://purl.obolibrary.org/obo/GO_0046812"
+      }
+    ]
+  },
+  "ID37": {
+    "pubmed_id": "PMID:32361028",
+    "passage": "Host protease dependence of SARS-CoV-2 entry is a critical step. SARS-CoV takes advantage of the endosomal cysteine proteases Cathepsin B and L (CTSL and CTSB). CTSL/B are crucial elements of lysosomal pathway and both enzymes are almost exclusively located in the lysosomes.",
+    "entities": [
+      {
+        "id": "http://purl.obolibrary.org/obo/GO_0019065",
+        "name": "receptor-mediated endocytosis of virus by host cell"
+      }
+    ],
+    "relations": []
+  },
+  "ID8": {
+    "pubmed_id": "PMID:32412710",
+    "passage": "Dyspnea is the most common symptom of severe disease and is often accompanied by hypoxemia (Fig. 1). Progressive respiratory failure develops in many patients with severe Covid-19 soon after the onset of dyspnea and hypoxemia. These patients commonly meet the criteria for the acute respiratory distress syndrome (ARDS), which is defined as the acute onset of bilateral infiltrates, severe hypoxemia, and lung edema that is not fully explained by cardiac failure or fluid overload.",
+    "entities": [
+      {
+        "id": "http://purl.bioontology.org/ontology/HOIP/HOIP_0036007",
+        "name": "respiratory dysfunction"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/HOIP/HOIP_0041839",
+        "name": "pulmonary edema"
+      }
+    ],
+    "relations": [
+      {
+        "subj": "http://purl.bioontology.org/ontology/HOIP/HOIP_0041839",
+        "rel_id": "http://purl.bioontology.org/ontology/HOIP/HOIP_0000069",
+        "rel_name": "has result",
+        "obj": "http://purl.bioontology.org/ontology/HOIP/HOIP_0036007"
+      }
+    ]
+  },
+  "ID78": {
+    "pubmed_id": "PMID:32412710",
+    "passage": "Severe Covid-19 may also lead to acute cardiac, kidney, and liver injury, in addition to cardiac arrhythmias, rhabdomyolysis, coagulopathy, and shock.",
+    "entities": [
+      {
+        "id": "http://purl.bioontology.org/ontology/HOIP/HOIP_0039496",
+        "name": "blood coagulationin coronavirus infection"
+      },
+      {
+        "id": "http://purl.obolibrary.org/obo/GO_0030194",
+        "name": "positive regulation of blood coagulation"
+      }
+    ],
+    "relations": [
+      {
+        "subj": "http://purl.obolibrary.org/obo/GO_0030194",
+        "rel_id": "http://purl.bioontology.org/ontology/HOIP/HOIP_0000069",
+        "rel_name": "has result",
+        "obj": "http://purl.bioontology.org/ontology/HOIP/HOIP_0039496"
+      }
+    ]
+  },
+  "ID107": {
+    "pubmed_id": "PMID:32412710",
+    "passage": "The majority of patients with severe Covid-19 have lymphopenia, and some have thromboembolic complications as well as disorders of the central or peripheral nervous system.",
+    "entities": [
+      {
+        "id": "http://purl.bioontology.org/ontology/HOIP/HOIP_0040474",
+        "name": "thrombus formation"
+      }
+    ],
+    "relations": []
+  },
+  "ID210": {
+    "pubmed_id": "PMID:32412710",
+    "passage": "Severe Covid-19 may also lead to acute cardiac, kidney, and liver injury, in addition to cardiac arrhythmias, rhabdomyolysis, coagulopathy, and shock. These organ failures may be associated with clinical and laboratory signs of inflammation, including high fevers, thrombocytopenia, hyperferritinemia, and elevations in C-reactive protein and interleukin-6.",
+    "entities": [
+      {
+        "id": "http://purl.bioontology.org/ontology/HOIP/HOIP_0001479",
+        "name": "decrease in platelet count"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/HOIP/HOIP_0039496",
+        "name": "blood coagulationin coronavirus infection"
+      },
+      {
+        "id": "http://purl.obolibrary.org/obo/GO_0030194",
+        "name": "positive regulation of blood coagulation"
+      }
+    ],
+    "relations": [
+      {
+        "subj": "http://purl.obolibrary.org/obo/GO_0030194",
+        "rel_id": "http://purl.bioontology.org/ontology/HOIP/HOIP_0000069",
+        "rel_name": "has result",
+        "obj": "http://purl.bioontology.org/ontology/HOIP/HOIP_0039496"
+      }
+    ]
+  },
+  "ID237": {
+    "pubmed_id": "PMID:32412710",
+    "passage": "Progressive respiratory failure develops in many patients with severe Covid-19 soon after the onset of dyspnea and hypoxemia. These patients commonly meet the criteria for the acute respiratory distress syndrome (ARDS), which is defined as the acute onset of bilateral infiltrates, severe hypoxemia, and lung edema that is not fully explained by cardiac failure or fluid overload.",
+    "entities": [
+      {
+        "id": "http://purl.bioontology.org/ontology/HOIP/HOIP_0036007",
+        "name": "respiratory dysfunction"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/HOIP/HOIP_0041839",
+        "name": "pulmonary edema"
+      }
+    ],
+    "relations": [
+      {
+        "subj": "http://purl.bioontology.org/ontology/HOIP/HOIP_0041839",
+        "rel_id": "http://purl.bioontology.org/ontology/HOIP/HOIP_0000069",
+        "rel_name": "has result",
+        "obj": "http://purl.bioontology.org/ontology/HOIP/HOIP_0036007"
+      }
+    ]
+  },
+  "ID152": {
+    "pubmed_id": "PMID:32687793",
+    "passage": "The virus binds to ACE2 receptors, which, among other locations, are expressed in pancreatic tissue and ﾎｲ-cells in particular.",
+    "entities": [
+      {
+        "id": "http://purl.bioontology.org/ontology/HOIP/HOIP_0040066",
+        "name": "Expression of ACE2"
+      },
+      {
+        "id": "http://purl.obolibrary.org/obo/GO_0046789",
+        "name": "host cell surface receptor binding"
+      }
+    ],
+    "relations": [
+      {
+        "subj": "http://purl.bioontology.org/ontology/HOIP/HOIP_0040066",
+        "rel_id": "http://purl.bioontology.org/ontology/HOIP/HOIP_0000069",
+        "rel_name": "has result",
+        "obj": "http://purl.obolibrary.org/obo/GO_0046789"
+      }
+    ]
+  },
+  "ID2": {
+    "pubmed_id": "PMID:32339221",
+    "passage": "The initial coagulopathy of COVID-19 presents with prominent elevation of D-dimer and fibrin/fibrinogen-degradation products, whereas abnormalities in prothrombin time, partial thromboplastin time, and platelet counts are relatively uncommon in initial presentations. Coagulation test screening, including the measurement of D-dimer and fibrinogen levels, is suggested.",
+    "entities": [
+      {
+        "id": "http://purl.bioontology.org/ontology/HOIP/HOIP_0031009",
+        "name": "increasing D-dimer concentration"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/HOIP/HOIP_0039496",
+        "name": "blood coagulationin coronavirus infection"
+      }
+    ],
+    "relations": [
+      {
+        "subj": "http://purl.bioontology.org/ontology/HOIP/HOIP_0039496",
+        "rel_id": "http://purl.bioontology.org/ontology/HOIP/HOIP_0000069",
+        "rel_name": "has result",
+        "obj": "http://purl.bioontology.org/ontology/HOIP/HOIP_0031009"
+      }
+    ]
+  },
+  "ID66": {
+    "pubmed_id": "PMID:33214651",
+    "passage": "Neutrophil extracellular traps (NETs) have been shown to trigger thromboinflammation in patients with COVID-19, leading to vascular thrombosis and a high risk of death.",
+    "entities": [
+      {
+        "id": "http://purl.bioontology.org/ontology/HOIP/HOIP_0041129",
+        "name": "neutrophil extracellular trap formation"
+      },
+      {
+        "id": "http://purl.obolibrary.org/obo/GO_0030194",
+        "name": "positive regulation of blood coagulation"
+      }
+    ],
+    "relations": [
+      {
+        "subj": "http://purl.bioontology.org/ontology/HOIP/HOIP_0041129",
+        "rel_id": "http://purl.bioontology.org/ontology/HOIP/HOIP_0000069",
+        "rel_name": "has result",
+        "obj": "http://purl.obolibrary.org/obo/GO_0030194"
+      }
+    ]
+  },
+  "ID236": {
+    "pubmed_id": "PMID:33214651",
+    "passage": "Thrombocytopenia in some patients with COVID-19 might be due to decreased platelet production in the lungs caused by ARDS and hypoxia during coronavirus infections.",
+    "entities": [
+      {
+        "id": "http://purl.bioontology.org/ontology/HOIP/HOIP_0001479",
+        "name": "decrease in platelet count"
+      }
+    ],
+    "relations": []
+  },
+  "ID299": {
+    "pubmed_id": "PMID:33214651",
+    "passage": "Additionally, autopsy reports of patients with COVID-19 indicate that thrombosis in small vessels (platelet-rich thrombotic microangiopathy), with or without haemorrhage, is associated with ARDS. In these patients, increased small-vessel thrombosis was associated with the typical ARDS pathology of diffusely oedematous lungs. This platelet response involving IL-1beta and other cytokines might possibly contribute to COVID-19-associated ARDS.",
+    "entities": [
+      {
+        "id": "http://purl.bioontology.org/ontology/HOIP/HOIP_0040474",
+        "name": "thrombus formation"
+      }
+    ],
+    "relations": []
+  },
+  "ID309": {
+    "pubmed_id": "PMID:33214651",
+    "passage": "Increased production of inflammatory chemokines and cytokines (many from platelets) and an excessive or uncontrolled innate immune response are typical characteristics of ARDS, including in the ARDS seen in COVID-19.",
+    "entities": [
+      {
+        "id": "http://purl.obolibrary.org/obo/GO_0002534",
+        "name": "cytokine production involved in inflammatory response"
+      }
+    ],
+    "relations": []
+  },
+  "ID34": {
+    "pubmed_id": "PMID:32221306",
+    "passage": "While cathepsin B inhibitor treatment did not show any marked effect on virus entry, cathepsin L inhibition treatment decreased entry of SARS-CoV-2 S pseudovirions into 293/hACE2 by over 76% (Fig. 4a), suggesting that cathepsin L should be essential for priming of SARS-CoV-2 S protein in lysosome for entry into 293/hACE2 cells.",
+    "entities": [
+      {
+        "id": "http://purl.bioontology.org/ontology/HOIP/HOIP_0036346",
+        "name": "cleavage of viral spike protein"
+      }
+    ],
+    "relations": []
+  },
+  "ID36": {
+    "pubmed_id": "PMID:32221306",
+    "passage": "Here, using SARS-CoV-2 S protein pseudovirus system, we confirm that human angiotensin converting enzyme 2 (hACE2) is the receptor for SARS-CoV-2, find that SARS-CoV-2 enters 293/hACE2 cells mainly through endocytosis, that PIKfyve, TPC2, and cathepsin L are critical for entry, and that SARS-CoV-2 S protein is less stable than SARS-CoV S. Phosphoinositides play many essential roles in endocytosis. Among them, one is phosphatidylinositol-3,5-bisphosphate (PI(3,5)P2), which regulates early endosome to late endosome dynamics. Two pore channel subtype 2 (TPC2) and TRPML1 in lysosome are two major downstream effectors of PI(3,5)P2. We confirmed this in this study, and further showed that blocking PIKfyve and TPC2 also strongly inhibited entry mediated by SARS-CoV-2 S protein, indicating that PI(3,5)P2 pathway might be considered as potential general drug target for CoV infection.",
+    "entities": [
+      {
+        "id": "http://purl.obolibrary.org/obo/GO_0019065",
+        "name": "receptor-mediated endocytosis of virus by host cell"
+      }
+    ],
+    "relations": []
+  },
+  "ID315": {
+    "pubmed_id": "PMID:32221306",
+    "passage": "Here, using SARS-CoV-2 S protein pseudovirus system, we confirm that human angiotensin converting enzyme 2 (hACE2) is the receptor for SARS-CoV-2, find that SARS-CoV-2 enters 293/hACE2 cells mainly through endocytosis, that PIKfyve, TPC2, and cathepsin L are critical for entry, and that SARS-CoV-2 S protein is less stable than SARS-CoV S. While blocking TPC2 activity by tetrandrine, an inhibitor for TPC2, decreased entry of SARS-CoV-2 S pseudovirions (Fig. 3f), treatment of cells with 130, a TRPML1 inhibitor, had no effect (Supplementary Fig. 1), indicating that TPC2, not TRPML1, is important for SARS-CoV-2 entry.",
+    "entities": [
+      {
+        "id": "http://purl.obolibrary.org/obo/GO_0046718",
+        "name": "viral entry into host cell"
+      }
+    ],
+    "relations": []
+  },
+  "ID266": {
+    "pubmed_id": "PMID:32336612",
+    "passage": "Increased pulmonary inflammation and coagulation have been reported as unwanted effects of enhanced and unopposed angiotensin II effects via the ACE竊但ngiotensin II竊但T1 receptor axis. In the lungs, such dysregulation would favor the progression of inflammatory and thrombotic processes triggered by local angiotensin II hyperactivity unopposed by angiotensin1-7.",
+    "entities": [
+      {
+        "id": "http://purl.obolibrary.org/obo/GO_0050729",
+        "name": "positive regulation of inflammatory response"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/HOIP/HOIP_0036335",
+        "name": "angiotensin signaling"
+      },
+      {
+        "id": "http://purl.obolibrary.org/obo/GO_0030194",
+        "name": "positive regulation of blood coagulation"
+      }
+    ],
+    "relations": [
+      {
+        "subj": "http://purl.bioontology.org/ontology/HOIP/HOIP_0036335",
+        "rel_id": "http://purl.bioontology.org/ontology/HOIP/HOIP_0000069",
+        "rel_name": "has result",
+        "obj": "http://purl.obolibrary.org/obo/GO_0030194"
+      },
+      {
+        "subj": "http://purl.bioontology.org/ontology/HOIP/HOIP_0036335",
+        "rel_id": "http://purl.bioontology.org/ontology/HOIP/HOIP_0000069",
+        "rel_name": "has result",
+        "obj": "http://purl.obolibrary.org/obo/GO_0050729"
+      }
+    ]
+  },
+  "ID32": {
+    "pubmed_id": "PMID:32142651",
+    "passage": "Here, we demonstrate that SARS-CoV-2 uses the SARS-CoV receptor ACE2 for entry and the serine protease TMPRSS2 for S protein priming. Cell entry of coronaviruses depends on binding of the viral spike (S) proteins to cellular receptors and on S protein priming by host cell proteases. Full inhibition was attained when camostat mesylate and E-64d, an inhibitor of CatB/L, were added (Figure 4A; Figure S3B), indicating that SARS-2-S can use both CatB/L as well as TMPRSS2 for priming in these cell lines.",
+    "entities": [
+      {
+        "id": "http://purl.obolibrary.org/obo/GO_0046789",
+        "name": "host cell surface receptor binding"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/HOIP/HOIP_0036346",
+        "name": "cleavage of viral spike protein"
+      },
+      {
+        "id": "http://purl.obolibrary.org/obo/GO_0046812",
+        "name": "host cell surface binding"
+      }
+    ],
+    "relations": [
+      {
+        "subj": "http://purl.obolibrary.org/obo/GO_0046789",
+        "rel_id": "http://purl.bioontology.org/ontology/HOIP/HOIP_0000069",
+        "rel_name": "has result",
+        "obj": "http://purl.obolibrary.org/obo/GO_0046812"
+      }
+    ]
+  },
+  "ID320": {
+    "pubmed_id": "PMID:32142651",
+    "passage": "Finally, authentic SARS-CoV-2 infected BHK-21 cells transfected to express ACE2 cells but not parental BHK-21 cells with high efficiency (Figure 3C), indicating that SARS-2-S, like SARS-S, uses ACE2 for cellular entry.",
+    "entities": [
+      {
+        "id": "http://purl.obolibrary.org/obo/GO_0046789",
+        "name": "host cell surface receptor binding"
+      }
+    ],
+    "relations": []
+  },
+  "ID321": {
+    "pubmed_id": "PMID:32142651",
+    "passage": "Here, we demonstrate that SARS-CoV-2 uses the SARS-CoV receptor ACE2 for entry and the serine protease TMPRSS2 for S protein priming.",
+    "entities": [
+      {
+        "id": "http://purl.obolibrary.org/obo/GO_0046812",
+        "name": "host cell surface binding"
+      }
+    ],
+    "relations": []
+  },
+  "ID119": {
+    "pubmed_id": "Wikipedia:Coagulation",
+    "passage": "When the endothelium is damaged, the normally isolated, underlying collagen is exposed to circulating platelets, which bind directly to collagen with collagen-specific glycoprotein Ia/IIa surface receptors. This adhesion is strengthened further by von Willebrand factor (vWF), which is released from the endothelium and from platelets; vWF forms additional links between the platelets' glycoprotein Ib/IX/V and A1 domain. Binding of collagen to glycoprotein VI triggers a signaling cascade that results in activation of platelet integrins Activated platelets release the contents of stored granules into the blood plasma. The main role of the tissue factor pathway is to generate a \\\"thrombin burst\\\", a process by which thrombin, the most important constituent of the coagulation cascade in terms of its feedback activation roles, is released very rapidly.",
+    "entities": [
+      {
+        "id": "http://purl.bioontology.org/ontology/HOIP/HOIP_0040561",
+        "name": "endothelium damage"
+      },
+      {
+        "id": "http://purl.obolibrary.org/obo/GO_0072378",
+        "name": "blood coagulation, fibrin clot formation"
+      },
+      {
+        "id": "http://purl.obolibrary.org/obo/GO_0002576",
+        "name": "platelet degranulation"
+      }
+    ],
+    "relations": []
+  },
+  "ID279": {
+    "pubmed_id": "Wikipedia:Coagulation",
+    "passage": "Activated integrins mediate tight binding of platelets to the extracellular matrix. This process adheres platelets to the site of injury. The coagulation cascade of secondary hemostasis has two initial pathways which lead to fibrin formation. These are the contact activation pathway (also known as the intrinsic pathway), and the tissue factor pathway (also known as the extrinsic pathway), which both lead to the same fundamental reactions that produce fibrin.",
+    "entities": [
+      {
+        "id": "http://purl.obolibrary.org/obo/GO_0072378",
+        "name": "blood coagulation, fibrin clot formation"
+      }
+    ],
+    "relations": []
+  },
+  "ID291": {
+    "pubmed_id": "Wikipedia:Coagulation",
+    "passage": "Activated platelets release the contents of stored granules into the blood plasma. The granules include ADP, serotonin, platelet-activating factor (PAF), vWF, platelet factor 4, and thromboxane A2 (TXA2), which, in turn, activate additional platelets. The granules' contents activate a Gq-linked protein receptor cascade, resulting in increased calcium concentration in the platelets' cytosol. The calcium activates protein kinase C, which, in turn, activates phospholipase A2 (PLA2). PLA2 then modifies the integrin membrane glycoprotein IIb/IIIa, increasing its affinity to bind fibrinogen.",
+    "entities": [
+      {
+        "id": "http://purl.obolibrary.org/obo/GO_0070051",
+        "name": "fibrinogen binding"
+      },
+      {
+        "id": "http://purl.obolibrary.org/obo/GO_0002576",
+        "name": "platelet degranulation"
+      }
+    ],
+    "relations": [
+      {
+        "subj": "http://purl.obolibrary.org/obo/GO_0002576",
+        "rel_id": "http://purl.bioontology.org/ontology/HOIP/HOIP_0000069",
+        "rel_name": "has result",
+        "obj": "http://purl.obolibrary.org/obo/GO_0070051"
+      }
+    ]
+  },
+  "ID292": {
+    "pubmed_id": "Wikipedia:Coagulation",
+    "passage": "The calcium activates protein kinase C, which, in turn, activates phospholipase A2 (PLA2). PLA2 then modifies the integrin membrane glycoprotein IIb/IIIa, increasing its affinity to bind fibrinogen. The activated platelets change shape from spherical to stellate, and the fibrinogen cross-links with glycoprotein IIb/IIIa aid in aggregation of adjacent platelets (completing primary hemostasis).",
+    "entities": [
+      {
+        "id": "http://purl.obolibrary.org/obo/GO_0070051",
+        "name": "fibrinogen binding"
+      },
+      {
+        "id": "http://purl.obolibrary.org/obo/GO_1901731",
+        "name": "positive regulation of platelet aggregation"
+      }
+    ],
+    "relations": [
+      {
+        "subj": "http://purl.obolibrary.org/obo/GO_0070051",
+        "rel_id": "http://purl.bioontology.org/ontology/HOIP/HOIP_0000069",
+        "rel_name": "has result",
+        "obj": "http://purl.obolibrary.org/obo/GO_1901731"
+      }
+    ]
+  },
+  "ID293": {
+    "pubmed_id": "Wikipedia:Coagulation",
+    "passage": "The activated platelets change shape from spherical to stellate, and the fibrinogen cross-links with glycoprotein IIb/IIIa aid in aggregation of adjacent platelets (completing primary hemostasis).[",
+    "entities": [
+      {
+        "id": "http://purl.obolibrary.org/obo/GO_1901731",
+        "name": "positive regulation of platelet aggregation"
+      },
+      {
+        "id": "http://purl.bioontology.org/ontology/HOIP/HOIP_0041424",
+        "name": "platelet morphology change"
+      }
+    ],
+    "relations": [
+      {
+        "subj": "http://purl.bioontology.org/ontology/HOIP/HOIP_0041424",
+        "rel_id": "http://purl.bioontology.org/ontology/HOIP/HOIP_0000069",
+        "rel_name": "has result",
+        "obj": "http://purl.obolibrary.org/obo/GO_1901731"
+      }
+    ]
+  },
+  "ID294": {
+    "pubmed_id": "Wikipedia:Coagulation",
+    "passage": "The main role of the tissue factor pathway is to generate a \\\"thrombin burst\\\", a process by which thrombin, the most important constituent of the coagulation cascade in terms of its feedback activation roles, is released very rapidly.",
+    "entities": [
+      {
+        "id": "http://purl.obolibrary.org/obo/GO_0072378",
+        "name": "blood coagulation, fibrin clot formation"
+      }
+    ],
+    "relations": []
+  },
+  "ID322": {
+    "pubmed_id": "PMID:32221306",
+    "passage": "Of note, SARS-CoV-2, but not SARS-CoV, S proteins induced syncytia formation on 293/hACE2 cells even in the absence of trypsin (Fig. 4c), suggesting that SARS-CoV-2 S proteins could be triggered upon the receptor binding without exogenous protease priming or activation.",
+    "entities": [
+      {
+        "id": "http://purl.obolibrary.org/obo/GO_0046789",
+        "name": "host cell surface receptor binding"
+      },
+      {
+        "id": "http://purl.obolibrary.org/obo/GO_0046812",
+        "name": "host cell surface binding"
+      }
+    ],
+    "relations": [
+      {
+        "subj": "http://purl.obolibrary.org/obo/GO_0046789",
+        "rel_id": "http://purl.bioontology.org/ontology/HOIP/HOIP_0000069",
+        "rel_name": "has result",
+        "obj": "http://purl.obolibrary.org/obo/GO_0046812"
+      }
+    ]
+  },
+  "ID166": {
+    "pubmed_id": "Wikipedia:Coagulation",
+    "passage": "When the endothelium is damaged, the normally isolated, underlying collagen is exposed to circulating platelets, which bind directly to collagen with collagen-specific glycoprotein Ia/IIa surface receptors. This adhesion is strengthened further by von Willebrand factor (vWF), which is released from the endothelium and from platelets; vWF forms additional links between the platelets' glycoprotein Ib/IX/V and A1 domain. Binding of collagen to glycoprotein VI triggers a signaling cascade that results in activation of platelet integrins",
+    "entities": [
+      {
+        "id": "http://purl.bioontology.org/ontology/HOIP/HOIP_0040561",
+        "name": "endothelium damage"
+      }
+    ],
+    "relations": []
+  },
+  "ID295": {
+    "pubmed_id": "Wikipedia:Coagulation",
+    "passage": "When the endothelium is damaged, the normally isolated, underlying collagen is exposed to circulating platelets, which bind directly to collagen with collagen-specific glycoprotein Ia/IIa surface receptors. This adhesion is strengthened further by von Willebrand factor (vWF), which is released from the endothelium and from platelets; vWF forms additional links between the platelets' glycoprotein Ib/IX/V and A1 domain. Binding of collagen to glycoprotein VI triggers a signaling cascade that results in activation of platelet integrins.",
+    "entities": [
+      {
+        "id": "http://purl.bioontology.org/ontology/HOIP/HOIP_0040561",
+        "name": "endothelium damage"
+      }
+    ],
+    "relations": []
+  },
+  "ID55": {
+    "pubmed_id": "ISBN:0815341504",
+    "passage": "Viruses: Biology, Applications, and Control Chapter 4, Innate immnune response and evasion, Table4-3",
+    "entities": [],
+    "relations": []
+  },
+  "ID261": {
+    "pubmed_id": "PMID:33214651",
+    "passage": "In addition to cytokine release, another important event in ARDS, as seen in COVID-19 pathology, is neutrophil recruitment to the pulmonary vasculature.",
+    "entities": [],
+    "relations": []
+  },
+  "ID209": {
+    "pubmed_id": "PMID:33753421",
+    "passage": "For the individual anti-TNF-treated patient, lower rates of seroconversion and reduced anti-SARS-CoV-2 antibody reactivity levels may increase their susceptibility to recurrent COVID-19. Seroprevalence, seroconversion and the magnitude of anti-SARS-CoV-2 antibody reactivity was significantly attenuated in infliximab-treated patients compared with vedolizumab-treated patients. Concomitant immunomodulator use with a thiopurine or methotrexate further blunted serological responses to SARS-CoV-2 infection in infliximab-treated patients, with only a third of patients having detectable anti-SARS-CoV-2 antibodies.",
+    "entities": [],
+    "relations": []
+  }
+}
